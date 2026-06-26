@@ -7,6 +7,7 @@ Backend, blockchain, and protocol engineer based in Buenos Aires. I work mostly 
 **At [Moonsong Labs](https://github.com/Moonsong-Labs)** I work in Rust on Substrate/Polkadot and Solana: runtime modules, node and client software, cross-chain bridges, and EVM compatibility. Some of that work is public:
 - [Moonsong-Labs/storage-hub](https://github.com/Moonsong-Labs/storage-hub): a Substrate-based decentralized storage network
 - [datahaven-xyz/datahaven](https://github.com/datahaven-xyz/datahaven): an EVM-compatible chain built on StorageHub
+- [solana-Foundation/payment-channels](https://github.com/solana-foundation/payment-channels): channels for agentic payments for the Solana network.
 
 **Background:** Polkadot Blockchain Academy Cohort 4 (perfect score), and Electronics Engineering at ITBA (top of class).
 
